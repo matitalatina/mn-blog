@@ -15,6 +15,8 @@ export interface WebsiteConfig {
   mailchimpName?: string;
   mailchimpEmailFieldName?: string;
   googleSiteVerification?: string;
+  umamiScriptUrl?: string;
+  umamiWebsiteId?: string;
   footer?: string;
 }
 
@@ -34,6 +36,8 @@ const config: WebsiteConfig = {
   mailchimpName: 'b_a8dbd77c4662328d660883c64_31345af945',
   mailchimpEmailFieldName: 'EMAIL',
   googleSiteVerification: 'GoogleCode',
+  umamiScriptUrl: 'https://umami.serina.mattianatali.com/script.js',
+  umamiWebsiteId: '666e17cb-d94b-4640-9fe4-00dd58d496ae',
   footer: '',
 };
 
